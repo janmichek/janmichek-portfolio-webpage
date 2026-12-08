@@ -42,7 +42,7 @@ type MarkdownPage = (meta: SiteMeta) => string
 const markdownPages: Record<string, MarkdownPage> = {
   '/': meta => `# Jan Michek
 
-Personal portfolio of Jan Michek - senior fullstack engineer focused on UI, UX and product.
+Personal portfolio of Jan Michek - senior software engineer focused on UI, UX and product.
 
 ## Pages
 

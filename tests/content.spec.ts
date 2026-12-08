@@ -68,12 +68,12 @@ describe('site content', () => {
     }
   })
 
-  it('serves the fullstack portfolio as the site content', () => {
+  it('serves the software engineering portfolio as the site content', () => {
     const content = useSiteContent()
-    expect(content.profile.role).toBe('Senior Fullstack Engineer')
+    expect(content.profile.role).toBe('Senior Software Engineer')
     expect(content.siteMeta).toBe(siteMeta)
     expect(content.goodies).toBe(portfolio.goodies)
-    expect(content.siteMeta.title).toContain('Senior Fullstack Engineer')
+    expect(content.siteMeta.title).toContain('Senior Software Engineer')
     expect(content.contact.find(link => link.label === 'CV')?.url).toBe(
       'https://drive.google.com/file/d/15UYhwj5YLYYs_Ax_uGOeV0DPhn_EsvDq/view?usp=sharing',
     )

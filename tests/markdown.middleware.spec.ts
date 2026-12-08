@@ -82,7 +82,7 @@ describe('markdown middleware', () => {
 
     expect(typeof body).toBe('string')
     expect(body).toContain('# Jan Michek')
-    expect(body).toContain('Personal portfolio of Jan Michek - senior fullstack engineer')
+    expect(body).toContain('Personal portfolio of Jan Michek - senior software engineer')
     expect(body).toContain(`${siteMeta.url}/gallery`)
     expect(event.headers.get('content-type')).toBe('text/markdown; charset=utf-8')
     expect(event.headers.get('cache-control')).toBe('public, max-age=0, must-revalidate')

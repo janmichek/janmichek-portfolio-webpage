@@ -76,6 +76,12 @@ export const goodies: ContentGoodie[] = [
     url: 'https://youtu.be/4jmVQlHASCY',
   },
   {
+    title: 'UXTapFix',
+    image: '/uxtapfix.webp',
+    text: 'macOS app that makes a three-finger tap and middle click real shortcuts. Close tabs, open links, quit Dock apps.',
+    url: 'https://github.com/janmichek/UXTapFix',
+  },
+  {
     title: 'Music production',
     image: '/honey-t.webp',
     text: '12+ million streams and communities built worldwide. Have a listen.',

@@ -50,7 +50,7 @@ describe('TheFooter', () => {
       'mailto:jan@janmichek.cz',
       'https://www.linkedin.com/in/jan-michek-web3/',
       'https://github.com/janmichek/',
-      'https://drive.google.com/file/d/15UYhwj5YLYYs_Ax_uGOeV0DPhn_EsvDq/view?usp=sharing',
+      'https://drive.google.com/file/d/12P67FuWJWabJf3PEQ3GuHAT1SbzLKROF/view?usp=sharing',
     ])
   })
 })

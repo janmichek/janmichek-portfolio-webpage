@@ -75,7 +75,7 @@ describe('site content', () => {
     expect(content.goodies).toBe(portfolio.goodies)
     expect(content.siteMeta.title).toContain('Senior Software Engineer')
     expect(content.contact.find(link => link.label === 'CV')?.url).toBe(
-      'https://drive.google.com/file/d/15UYhwj5YLYYs_Ax_uGOeV0DPhn_EsvDq/view?usp=sharing',
+      'https://drive.google.com/file/d/12P67FuWJWabJf3PEQ3GuHAT1SbzLKROF/view?usp=sharing',
     )
   })
 })

@@ -8,17 +8,6 @@ export const baseProfile = {
 
 export const projects: ContentProject[] = [
   {
-    id: 'agent-chat',
-    title: 'Agent chat',
-    tag: 'Web3 chat UI',
-    url: 'https://8004-web3-agent-chat.vercel.app/',
-    image: '/agent-chat.webp',
-    lead: 'Web3 chat UI to talk to trustless agents. The app can create ERC-8004 compliant agent and prompt it to send funds, call contracts, manage ENS names and receive feedback.',
-    links: [
-      { label: 'Live app', url: 'https://8004-web3-agent-chat.vercel.app/' },
-    ],
-  },
-  {
     id: 'melodot',
     title: 'Melodot',
     tag: 'Polkadot Hackathon winner',
@@ -140,7 +129,7 @@ export function createContact(role: string): ContentLink[] {
     },
     {
       label: 'CV',
-      url: 'https://drive.google.com/file/d/15UYhwj5YLYYs_Ax_uGOeV0DPhn_EsvDq/view?usp=sharing',
+      url: 'https://drive.google.com/file/d/12P67FuWJWabJf3PEQ3GuHAT1SbzLKROF/view?usp=sharing',
       title: 'CV.pdf',
       text: 'PDF · Download',
       icon: 'cv',

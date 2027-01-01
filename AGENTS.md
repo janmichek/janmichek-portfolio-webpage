@@ -49,8 +49,8 @@ Rules:
    class (`class="app-card app-card--featured"`), and is styled as
    `.app-card--featured`, not as a new block.
 4. Block names are unique and descriptive, and should match the component or
-   page in kebab-case: `TheSidebar.vue` → `the-sidebar`, `AppTable.vue` →
-   `app-table`. Do not add new generic blocks. Existing `header`, `footer`,
+   page in kebab-case: `TheSidebar.vue` → `the-sidebar`, `AppSwiper.vue` →
+   `app-swiper`. Do not add new generic blocks. Existing `header`, `footer`,
    `sidebar`, `layout` and `slide` blocks are legacy and should be renamed when
    you touch them. (`layout-*` in `_animations.css` is a Vue transition name,
    not a CSS class.)

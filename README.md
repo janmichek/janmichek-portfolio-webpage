@@ -114,6 +114,13 @@ The application follows modern Vue.js patterns with:
 - **Hosting**: Vercel (static pre-rendered output)
 - **Tooling**: oxlint, Biome, bun
 
+## WebMCP
+
+The site registers WebMCP tools (`document.modelContext.registerTool`) on supported browsers,
+so an in-browser agent can read portfolio content and drive safe in-page actions (navigation,
+gallery selection). Registration is a no-op on unsupported browsers and leaves normal visitors
+unaffected. Tools are defined in `webmcp/` and registered through `composables/useModelContextTools.ts`.
+
 ## License
 
 Personal portfolio project - all rights reserved.

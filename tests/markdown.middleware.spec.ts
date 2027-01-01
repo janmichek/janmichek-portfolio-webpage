@@ -117,7 +117,6 @@ describe('markdown middleware', () => {
   it.each([
     ['/gallery', '# Gallery'],
     ['/git-flow', '# Git Flow'],
-    ['/karabiner', '# Karabiner'],
     ['/tech-links', '# Tech Links'],
     ['/webdesign-checklist', '# Webdesign Checklist'],
   ])('serves markdown for %s', async (pathname, heading) => {

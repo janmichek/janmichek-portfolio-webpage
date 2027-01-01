@@ -19,19 +19,6 @@ test('visitor clicks through the portfolio and its goodie pages', async ({ page 
   await expect(page).toHaveURL(/#contact$/)
   await expect(page.getByRole('link', { name: 'jan@janmichek.cz' })).toBeVisible()
 
-  await page.getByRole('link', { name: /Karabiner shortcuts/ }).click()
-  await expect(page).toHaveURL(/\/karabiner$/)
-  await expect(page.getByRole('heading', { level: 2, name: 'Karabiner Shortcuts' })).toBeVisible()
-
-  await page.getByRole('button', { name: 'Firefox' }).click()
-  await expect(page.getByRole('heading', { level: 2, name: 'Firefox' })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 2, name: 'Navigation' })).toHaveCount(0)
-
-  const pages = page.getByRole('navigation', { name: 'Pages' })
-  await pages.getByRole('link', { name: 'Home' }).click()
-  await expect(page).toHaveURL(/\/$/)
-  await expect(page.getByRole('heading', { level: 1, name: 'Jan Michek' })).toBeVisible()
-
   await page.getByRole('link', { name: /Photo gallery/ }).click()
   await expect(page).toHaveURL(/\/gallery$/)
   await expect(page.getByRole('heading', { level: 2, name: 'Photo Gallery' })).toBeVisible()
@@ -41,6 +28,7 @@ test('visitor clicks through the portfolio and its goodie pages', async ({ page 
   await page.getByRole('button', { name: 'Next slide' }).click()
   await expect(activeSlide.getByText('Bougainvillea spectabilis - Puerto de la Cruz')).toBeVisible()
 
+  const pages = page.getByRole('navigation', { name: 'Pages' })
   await pages.getByRole('link', { name: 'Home' }).click()
   await expect(page).toHaveURL(/\/$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Jan Michek' })).toBeVisible()

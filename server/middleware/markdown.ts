@@ -48,7 +48,6 @@ Personal portfolio of Jan Michek - senior software engineer focused on UI, UX an
 
 - [Gallery](${meta.url}/gallery) - Visual projects
 - [Git Flow](${meta.url}/git-flow) - Git workflow guide
-- [Karabiner](${meta.url}/karabiner) - Karabiner config
 - [Tech Links](${meta.url}/tech-links) - Curated tech resources
 - [Webdesign Checklist](${meta.url}/webdesign-checklist) - Webdesign checklist
 
@@ -70,12 +69,6 @@ See more at ${meta.url}/gallery
 Git workflow guide.
 
 ${meta.url}/git-flow
-`,
-  '/karabiner': meta => `# Karabiner
-
-Karabiner configuration.
-
-${meta.url}/karabiner
 `,
   '/tech-links': meta => `# Tech Links
 

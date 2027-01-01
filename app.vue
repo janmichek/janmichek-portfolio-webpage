@@ -1,5 +1,11 @@
 <script setup lang="ts">
+import { createGlobalTools } from '~/webmcp/globalTools'
+import { useModelContextTools } from '~/composables/useModelContextTools'
+
 const { siteMeta } = useSiteContent()
+
+const router = useRouter()
+useModelContextTools(createGlobalTools({ router }))
 
 const siteUrl = `${siteMeta.url}/`
 

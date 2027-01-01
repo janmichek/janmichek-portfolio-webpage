@@ -77,12 +77,6 @@ export const goodies: ContentGoodie[] = [
     url: 'https://open.spotify.com/artist/52iWG2c2P0K6HmGrAAUyoP?si=SuOL9lY1QuyCI1FDBOzO9A',
   },
   {
-    title: 'Karabiner shortcuts',
-    image: '/karabiner.webp',
-    text: 'And I am UX freak. All my setup is heavily customized! Many of them are genuinely useful for everyone.',
-    url: '/karabiner',
-  },
-  {
     title: 'Melodot walkthrough',
     image: '/melodot-walkthrough.webp',
     text: 'Music discovery & donation dApp from the Polkadot Builder hackathon.',

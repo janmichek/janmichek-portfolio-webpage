@@ -1,5 +1,5 @@
 <script setup>
-import { computed, useId } from 'vue'
+import { computed, ref, useId } from 'vue'
 import { A11y, Navigation } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/vue'
 import 'swiper/css'
@@ -14,12 +14,25 @@ const props = defineProps({
 
 const modules = [A11y, Navigation]
 const uid = useId()
+const swiperRef = ref(null)
 const imageCount = computed(() => props.images?.length ?? 0)
 const hasImages = computed(() => imageCount.value > 0)
 const hasMultiple = computed(() => imageCount.value > 1)
 const navigation = computed(() => (hasMultiple.value
   ? { prevEl: `#${uid}-prev`, nextEl: `#${uid}-next` }
   : false))
+defineExpose({
+  slideTo(index) {
+    const swiper = swiperRef.value
+    if (!swiper) return
+    if (hasMultiple.value) swiper.slideToLoop(index)
+    else swiper.slideTo(index)
+  },
+  getActiveIndex() {
+    return swiperRef.value?.realIndex ?? 0
+  },
+})
+
 </script>
 
 <template>
@@ -39,6 +52,7 @@ const navigation = computed(() => (hasMultiple.value
         aria-label="Next image"/>
     </template>
     <swiper
+      ref="swiperRef"
       class="gallery-swiper__track"
       :modules="modules"
       :loop="hasMultiple"

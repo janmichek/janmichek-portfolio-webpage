@@ -56,7 +56,6 @@ export default defineNuxtConfig({
     '/': { prerender: true, headers: { Vary: 'Accept' } },
     '/gallery': { headers: { Vary: 'Accept' } },
     '/git-flow': { headers: { Vary: 'Accept' } },
-    '/karabiner': { headers: { Vary: 'Accept' } },
     '/tech-links': { headers: { Vary: 'Accept' } },
     '/webdesign-checklist': { headers: { Vary: 'Accept' } },
   },

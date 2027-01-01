@@ -15,6 +15,9 @@ const props = defineProps({
 const modules = [A11y, Navigation]
 const uid = useId()
 const swiperRef = ref(null)
+function onSwiper(swiper) {
+  swiperRef.value = swiper
+}
 const imageCount = computed(() => props.images?.length ?? 0)
 const hasImages = computed(() => imageCount.value > 0)
 const hasMultiple = computed(() => imageCount.value > 1)
@@ -52,7 +55,7 @@ defineExpose({
         aria-label="Next image"/>
     </template>
     <swiper
-      ref="swiperRef"
+      @swiper="onSwiper"
       class="gallery-swiper__track"
       :modules="modules"
       :loop="hasMultiple"
